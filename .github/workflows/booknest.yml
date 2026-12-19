@@ -25,8 +25,8 @@ jobs:
             echo "Error: README.md is missing!"
             exit 1
           fi
-          if [ ! -f "books.csv" ]; then
-            echo "Error: books.csv is missing!"
+          if [ ! -f "book.csv" ]; then
+            echo "Error: book.csv is missing!"
             exit 1
           fi
       - name: Print success message
