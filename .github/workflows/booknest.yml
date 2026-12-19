@@ -1,0 +1,35 @@
+name: BookNest CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  verify-files:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out the code
+        uses: actions/checkout@v5
+
+      - name: List project files
+        run: ls -la
+
+      - name: Check that README.md and books.csv exist
+        run: |
+          if [ ! -f "README.md" ]; then
+            echo "Error: README.md is missing!"
+            exit 1
+          fi
+          if [ ! -f "books.csv" ]; then
+            echo "Error: books.csv is missing!"
+            exit 1
+          fi
+      - name: Print success message
+        run: echo "BookNest build passed"
+
+
