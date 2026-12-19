@@ -1,3 +1,22 @@
+Skip to content
+poojagandhi55555-dotcom
+booknest
+Repository navigation
+Code
+Issues
+Pull requests
+Actions
+Projects
+Wiki
+Security and quality
+Insights
+Settings
+BookNest CI
+F103- CIWORKFLOW #6
+All jobs
+Run details
+Workflow file for this run
+.github/workflows/booknest-ci.yml at e29ea8e
 name: BookNest CI
 
 on:
@@ -29,6 +48,5 @@ jobs:
             echo "Error: books.csv is missing!"
             exit 1
           fi
-
       - name: Print success message
         run: echo "BookNest build passed"
