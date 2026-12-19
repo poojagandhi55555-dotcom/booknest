@@ -19,7 +19,7 @@ jobs:
       - name: List project files
         run: ls -la
 
-      - name: Check that README.md and books.csv exist
+      - name: Check that README.md and book.csv exist
         run: |
           if [ ! -f "README.md" ]; then
             echo "Error: README.md is missing!"
