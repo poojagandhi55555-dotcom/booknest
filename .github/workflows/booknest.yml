@@ -25,11 +25,10 @@ jobs:
             echo "Error: README.md is missing!"
             exit 1
           fi
-          if [ ! -f "book.csv" ]; then
-            echo "Error: book.csv is missing!"
+          if [ ! -f ".gitignore" ]; then
+            echo "Error: .gitignore is missing!"
             exit 1
           fi
+
       - name: Print success message
         run: echo "BookNest build passed"
-
-
